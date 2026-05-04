@@ -1,0 +1,34 @@
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;   /* 🔥 important fix */
+  z-index: 1000;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.nav__logo {
+  color: red;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav__right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav__button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  white-space: nowrap; /* prevents text breaking */
+}
